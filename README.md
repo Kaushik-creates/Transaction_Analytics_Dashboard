@@ -5,7 +5,7 @@ An interactive Power BI dashboard built to analyse mobile sales performance acro
 Quickly inspect, clean, and summarize corporate datasets before sharing reports or building downstream visuals.
 > **Preview:** Watch the short walkthrough on LinkedIn to see the interface, input flow, and summary outputs in action before cloning.
 ## Tutorial & Preview
-[![Business Intelligence & Transaction Analysis Dashboard](Transaction_Analytics_Dashboard.png)
+[![Business Intelligence & Transaction Analysis Dashboard](Transaction Analytics Dashboard.png)
 ](https://www.linkedin.com/posts/kaushikjain2004_dataanalysis-businessanalytics-python-activity-7538274442699874305-5bdT?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE-gtJIBw-A3s0ScBmrRhK84Np3IGxmzno0](https://lnkd.in/p/dp3QA4sT)
 
 
